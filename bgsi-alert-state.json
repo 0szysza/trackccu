@@ -691,7 +691,7 @@
         "previousName": "[🎄XMAS] Bubble Gum Simulator INFINITY"
       },
       "detectedAt": "2026-12-04T17:25:35.589Z",
-      "status": "pending",
+      "status": "sending",
       "game": {
         "slug": "bgsi",
         "universeId": "6504986360",
