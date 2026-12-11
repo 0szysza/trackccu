@@ -681,42 +681,6 @@
   "lastUpdateAt": "2026-12-11T17:39:52.237Z",
   "queue": [
     {
-      "key": "4c6e7468ff2328644c30b707",
-      "category": "updates",
-      "item": {
-        "slug": "bgsi",
-        "universeId": "6504986360",
-        "placeId": "85896571713843",
-        "name": "[SOON] Bubble Gum Simulator INFINITY",
-        "siteUrl": "https://0szysza.github.io/trackccu/games/85896571713843/",
-        "description": "Welcome to Bubble Gum Simulator INFINITY! 🫧\n\n🎄Christmas Part 1.5 is here!\n\n🍀 2x Infinity Chance is enabled ALL WEEK until Christmas Part 2!\n💎 3 Limited Time Infinity Pets in all Christmas Eggs ONLY UNTIL Christmas Part 2!\n❄️ Special Christmas Guild Season!\n🎄Advent Calendar!\n🏆 Christmas Event themed rewards & Guild Season Egg!\n🔮 Christmas Secrets Hatched Leaderboard!\n🍬 Special Bundle + Exclusive Pets!\n\n☁️ Blow Bubble Gum to increase its size and jump into the clouds. Discover islands and secrets in the sky!\n\n🥚 Hatch rare pets and build a powerful pet team!\n\nA game by Rumble Studios.",
-        "updatedAt": "2026-12-11T17:39:52.237Z",
-        "createdAt": "2024-09-02T20:33:13.033Z",
-        "playing": 7584,
-        "visits": 636827636,
-        "favorites": 240742,
-        "creator": "Rumble Studios",
-        "previousUpdatedAt": "2026-12-04T17:29:53.798Z",
-        "previousName": "[🎄UPD] Bubble Gum Simulator INFINITY"
-      },
-      "detectedAt": "2026-12-11T17:45:30.857Z",
-      "status": "sending",
-      "game": {
-        "slug": "bgsi",
-        "universeId": "6504986360",
-        "placeId": "85896571713843",
-        "name": "[SOON] Bubble Gum Simulator INFINITY",
-        "siteUrl": "https://0szysza.github.io/trackccu/games/85896571713843/",
-        "description": "Welcome to Bubble Gum Simulator INFINITY! 🫧\n\n🎄Christmas Part 1.5 is here!\n\n🍀 2x Infinity Chance is enabled ALL WEEK until Christmas Part 2!\n💎 3 Limited Time Infinity Pets in all Christmas Eggs ONLY UNTIL Christmas Part 2!\n❄️ Special Christmas Guild Season!\n🎄Advent Calendar!\n🏆 Christmas Event themed rewards & Guild Season Egg!\n🔮 Christmas Secrets Hatched Leaderboard!\n🍬 Special Bundle + Exclusive Pets!\n\n☁️ Blow Bubble Gum to increase its size and jump into the clouds. Discover islands and secrets in the sky!\n\n🥚 Hatch rare pets and build a powerful pet team!\n\nA game by Rumble Studios.",
-        "updatedAt": "2026-12-11T17:39:52.237Z",
-        "createdAt": "2024-09-02T20:33:13.033Z",
-        "playing": 7584,
-        "visits": 636827636,
-        "favorites": 240742,
-        "creator": "Rumble Studios"
-      }
-    },
-    {
       "key": "0ce3881b31285c5fe44d6b14",
       "category": "products",
       "item": {
@@ -1040,7 +1004,8 @@
     "6b06b24171592b76799452e7",
     "c776fb24a511908d8cf2bbc3",
     "d7c27895318f98ce2ef4fae3",
-    "3db0df6d42853cd8a1ea8351"
+    "3db0df6d42853cd8a1ea8351",
+    "4c6e7468ff2328644c30b707"
   ],
   "checkedAt": "2026-12-11T17:45:30.359Z"
 }
