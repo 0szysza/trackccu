@@ -705,15 +705,52 @@
     "name": "[🎊] Bubble Gum Simulator INFINITY",
     "siteUrl": "https://0szysza.github.io/trackccu/games/85896571713843/",
     "description": "Welcome to Bubble Gum Simulator INFINITY! 🫧\n\n☁️ Blow Bubble Gum to increase its size and jump into the clouds. Discover islands and secrets in the sky!\n🥚 Hatch rare pets and build a powerful pet team!\n\n🎊 We're celebrating the New Year with a special event in Bubble Gum Simulator INFINITY!\n🥚 New Annual New Year's Egg!\n🔮 4 New Years themed Secret Pets!\n👽 The Alien Season Pass is here! Alongside a surprise Season Pass Revamp!\n💎 Infinite Track Perk Rebirths! When you max out Season Perks, reset them to receive various buffs! reaching max Season Perks again lets you perform another rebirth!\n⭐ Perk Rebirths can be stacked infinitely, we've also reduced the points required to max out Season Perks by over 50%\n🍀 Rebirthing provides extra Infinite Track Pet Luck, XL Luck, Item Quantity, & more!\n🔥 Enchant Combos! Create Enchant Combinations you can save and roll for!\n\nA game by Rumble Studios.",
-    "updatedAt": "2027-01-01T19:34:13.528Z",
+    "updatedAt": "2027-01-01T19:38:14.496Z",
     "createdAt": "2024-09-02T20:33:13.033Z",
-    "playing": 7271,
-    "visits": 645146002,
-    "favorites": 241084,
+    "playing": 7304,
+    "visits": 645147459,
+    "favorites": 241085,
     "creator": "Rumble Studios"
   },
-  "lastUpdateAt": "2027-01-01T19:34:13.528Z",
-  "queue": [],
+  "lastUpdateAt": "2027-01-01T19:38:14.496Z",
+  "queue": [
+    {
+      "key": "4e8bc1c90f7211c91c471966",
+      "category": "updates",
+      "item": {
+        "slug": "bgsi",
+        "universeId": "6504986360",
+        "placeId": "85896571713843",
+        "name": "[🎊] Bubble Gum Simulator INFINITY",
+        "siteUrl": "https://0szysza.github.io/trackccu/games/85896571713843/",
+        "description": "Welcome to Bubble Gum Simulator INFINITY! 🫧\n\n☁️ Blow Bubble Gum to increase its size and jump into the clouds. Discover islands and secrets in the sky!\n🥚 Hatch rare pets and build a powerful pet team!\n\n🎊 We're celebrating the New Year with a special event in Bubble Gum Simulator INFINITY!\n🥚 New Annual New Year's Egg!\n🔮 4 New Years themed Secret Pets!\n👽 The Alien Season Pass is here! Alongside a surprise Season Pass Revamp!\n💎 Infinite Track Perk Rebirths! When you max out Season Perks, reset them to receive various buffs! reaching max Season Perks again lets you perform another rebirth!\n⭐ Perk Rebirths can be stacked infinitely, we've also reduced the points required to max out Season Perks by over 50%\n🍀 Rebirthing provides extra Infinite Track Pet Luck, XL Luck, Item Quantity, & more!\n🔥 Enchant Combos! Create Enchant Combinations you can save and roll for!\n\nA game by Rumble Studios.",
+        "updatedAt": "2027-01-01T19:38:14.496Z",
+        "createdAt": "2024-09-02T20:33:13.033Z",
+        "playing": 7304,
+        "visits": 645147459,
+        "favorites": 241085,
+        "creator": "Rumble Studios",
+        "previousUpdatedAt": "2027-01-01T19:34:13.528Z",
+        "previousName": "[🎊] Bubble Gum Simulator INFINITY"
+      },
+      "detectedAt": "2027-01-01T19:40:29.645Z",
+      "status": "pending",
+      "game": {
+        "slug": "bgsi",
+        "universeId": "6504986360",
+        "placeId": "85896571713843",
+        "name": "[🎊] Bubble Gum Simulator INFINITY",
+        "siteUrl": "https://0szysza.github.io/trackccu/games/85896571713843/",
+        "description": "Welcome to Bubble Gum Simulator INFINITY! 🫧\n\n☁️ Blow Bubble Gum to increase its size and jump into the clouds. Discover islands and secrets in the sky!\n🥚 Hatch rare pets and build a powerful pet team!\n\n🎊 We're celebrating the New Year with a special event in Bubble Gum Simulator INFINITY!\n🥚 New Annual New Year's Egg!\n🔮 4 New Years themed Secret Pets!\n👽 The Alien Season Pass is here! Alongside a surprise Season Pass Revamp!\n💎 Infinite Track Perk Rebirths! When you max out Season Perks, reset them to receive various buffs! reaching max Season Perks again lets you perform another rebirth!\n⭐ Perk Rebirths can be stacked infinitely, we've also reduced the points required to max out Season Perks by over 50%\n🍀 Rebirthing provides extra Infinite Track Pet Luck, XL Luck, Item Quantity, & more!\n🔥 Enchant Combos! Create Enchant Combinations you can save and roll for!\n\nA game by Rumble Studios.",
+        "updatedAt": "2027-01-01T19:38:14.496Z",
+        "createdAt": "2024-09-02T20:33:13.033Z",
+        "playing": 7304,
+        "visits": 645147459,
+        "favorites": 241085,
+        "creator": "Rumble Studios"
+      }
+    }
+  ],
   "delivered": [
     "7aa8125606aa7db9838c704b",
     "a4220fb5646d9071532b43bb",
@@ -985,5 +1022,5 @@
     "0fd42467e18e1e0aef75181e",
     "1058d61bc62b6c09135cd6bb"
   ],
-  "checkedAt": "2027-01-01T19:35:23.435Z"
+  "checkedAt": "2027-01-01T19:40:28.955Z"
 }
